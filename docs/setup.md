@@ -40,19 +40,24 @@ Start your agent session inside this repo folder. Each tool picks up the config 
 | Antigravity / Gemini | `AGENTS.md` | Reads `.agents/skills/` automatically |
 | Cursor / Copilot | `AGENTS.md` | Reads `.agents/skills/` or `AGENTS.md` |
 
-### Claude Code plugin install (recommended for global skills)
+### Plugin install (recommended for global skills)
 
-If you want `/teach-me` and `/review-my-code` available in any repo (not just when starting from `FRC2713/home`), install the plugin in Claude Code:
+If you want `teach-me`, `review-my-code`, and `create-hawk-app` available in any repo (not just when starting from `FRC2713/home`), install the plugin:
+
+In Claude Code:
 
 ```text
 /plugin marketplace add frc2713/home
 /plugin install frc2713-skills@frc2713
 ```
 
-Update later with:
+Update later with `/plugin marketplace update frc2713`.
 
-```text
-/plugin marketplace update frc2713
+In Codex:
+
+```bash
+codex plugin marketplace add frc2713/home --ref main
+codex plugin add frc2713-skills@frc2713
 ```
 
 ## 4. Windows notes

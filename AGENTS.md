@@ -25,14 +25,15 @@ All local clones live as sibling directories beside this repo (`../<repo>`). Poi
 - **Hawk Suite production:** app bugs belong in the individual app repos, not `hawk_suite`. Production releases only happen through `hawk_suite`'s release workflow after explicit confirmation.
 - **Youth protection (`hawk-mod`):** never weaken or bypass `hawk-mod`'s token-plane isolation, one-way roster sync, `administrator()` gating, or no-message-text logging rules.
 
-## Student learning skills
+## Team skills
 
 Team skills live in `plugins/frc2713-skills/skills/` (synced to `.agents/skills/` for workspace discovery):
 
 - `/teach-me <topic>`: adaptive Java and FRC tutor aligned with the `software_training` curriculum. Calibrates what the student knows and teaches one step at a time.
 - `/review-my-code`: interactive teaching code review for FRC and WPILib Java. Surfaces issues worst-first and guides the student to fix them instead of rewriting the file.
+- `/create-hawk-app`: guides a non-programmer through preflight checks, creating a safe copy of `hawk-app-template`, describing the app, verifying it, and opening it locally.
 
-When a student asks to learn a concept or wants a teaching review of their robot code, use these skills.
+When a student asks to learn a concept or wants a teaching review of their robot code, use `/teach-me` or `/review-my-code`.
 
 ## Shared docs
 

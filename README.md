@@ -29,25 +29,31 @@ This repo gives students and mentors one entry point for coding agents across ou
 | --- | --- |
 | `/teach-me <topic>` | Adaptive Java and FRC tutor aligned with the `software_training` curriculum. Calibrates what you know and guides you one step at a time. |
 | `/review-my-code` | Interactive teaching code review for FRC / WPILib Java. Walks through your code worst-first and guides you to fix issues yourself. |
+| `/create-hawk-app` | Guides a non-programmer through checking their computer, creating a safe copy of the Hawk app template, describing their app, verifying it, and opening it locally. |
 
-### Installing skills in Claude Code
+### Installing skills globally
 
-If you want team skills available globally (even when you start Claude Code inside a child repo like `Robot2026` or `software_training`):
+In Claude Code:
 
 ```text
 /plugin marketplace add frc2713/home
 /plugin install frc2713-skills@frc2713
 ```
 
-Update later with:
+Update later with `/plugin marketplace update frc2713`.
 
-```text
-/plugin marketplace update frc2713
+In Codex:
+
+```bash
+codex plugin marketplace add frc2713/home --ref main
+codex plugin add frc2713-skills@frc2713
 ```
+
+Invoke skills with `/skill-name` in Claude Code or `$skill-name` in Codex.
 
 ### Adding or editing a skill
 
 1. Edit or create `plugins/frc2713-skills/skills/<skill-name>/SKILL.md`.
 2. Run `node scripts/sync-skills.mjs` to update `.agents/skills/`.
-3. Bump `version` in both `plugins/frc2713-skills/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`.
+3. Bump `version` in `plugins/frc2713-skills/.claude-plugin/plugin.json`, `plugins/frc2713-skills/.codex-plugin/plugin.json`, and `.claude-plugin/marketplace.json`.
 4. Update the Skills table above and open a PR.
