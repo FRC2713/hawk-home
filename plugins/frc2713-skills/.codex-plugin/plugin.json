@@ -1,6 +1,6 @@
 {
   "name": "frc2713-skills",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Shared skills for the FRC 2713 software team.",
   "author": {
     "name": "FRC 2713 - Red Hawk Robotics"
@@ -20,7 +20,8 @@
     "defaultPrompt": [
       "Use $create-hawk-app to help me create my first Hawk app.",
       "Use $teach-me to teach me a programming concept.",
-      "Use $review-my-code to review my robot code with me."
+      "Use $review-my-code to review my robot code with me.",
+      "Use $org-summary to summarize FRC 2713 GitHub issue activity for Slack."
     ],
     "brandColor": "#BA0C2F"
   }

@@ -32,6 +32,7 @@ Team skills live in `plugins/frc2713-skills/skills/` (synced to `.agents/skills/
 - `/teach-me <topic>`: adaptive Java and FRC tutor aligned with the `software_training` curriculum. Calibrates what the student knows and teaches one step at a time.
 - `/review-my-code`: interactive teaching code review for FRC and WPILib Java. Surfaces issues worst-first and guides the student to fix them instead of rewriting the file.
 - `/create-hawk-app`: guides a non-programmer through preflight checks, creating a safe copy of `hawk-app-template`, describing the app, verifying it, and opening it locally.
+- `/org-summary [duration]`: summarizes GitHub issue and pull request activity across all active `FRC2713` repos tracked in this repo into a Slack-ready update. Asks for a duration if omitted.
 
 When a student asks to learn a concept or wants a teaching review of their robot code, use `/teach-me` or `/review-my-code`.
 

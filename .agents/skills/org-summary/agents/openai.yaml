@@ -1,0 +1,4 @@
+interface:
+  display_name: "Org Summary"
+  short_description: "Build a Slack summary of FRC 2713 GitHub issue and PR activity"
+  default_prompt: "Use $org-summary to summarize FRC 2713 GitHub issue and PR activity for Slack."
