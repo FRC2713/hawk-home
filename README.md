@@ -1,0 +1,53 @@
+# FRC 2713 home
+
+Shared Home Repo for Red Hawk Robotics (FRC Team 2713), following [the Home Repo pattern](https://www.aihero.dev/the-home-repo-pattern).
+
+This repo gives students and mentors one entry point for coding agents across our repositories, along with shared team docs, branding rules, and skills.
+
+## Layout
+
+- `AGENTS.md`: session entry point for Codex, Antigravity, Cursor, and other cross-harness tools.
+- `CLAUDE.md`: one-line pointer (`@AGENTS.md`) for Claude Code.
+- `repos/`: pointers to active `FRC2713` repositories grouped by area, using sibling paths (`../<repo>`).
+- `docs/`: shared branding, coding standards, machine setup, and issue-tracker conventions.
+- `plugins/frc2713-skills/`: canonical team skills (`teach-me`, `review-my-code`) exposed as a Claude Code plugin marketplace.
+- `.agents/skills/`: synced copy of team skills for cross-platform workspace discovery without Windows symlink issues.
+- `scripts/sync-skills.mjs`: keeps `.agents/skills/` in sync with `plugins/frc2713-skills/skills/`.
+
+## Quick start
+
+1. Clone this repo into the same parent folder as your other FRC 2713 clones (for example `~/code/home` or `C:\code\home`; if you already have a personal `home` folder, clone it as `frc2713-home`):
+   ```bash
+   git clone https://github.com/FRC2713/home.git
+   ```
+2. Start your coding agent inside this folder. It reads `AGENTS.md` (or `CLAUDE.md`), looks up sibling repos under `../<repo>`, and clones missing ones when needed.
+3. For full macOS, Windows, and harness instructions, see [docs/setup.md](docs/setup.md).
+
+## Team skills
+
+| Skill | What it does |
+| --- | --- |
+| `/teach-me <topic>` | Adaptive Java and FRC tutor aligned with the `software_training` curriculum. Calibrates what you know and guides you one step at a time. |
+| `/review-my-code` | Interactive teaching code review for FRC / WPILib Java. Walks through your code worst-first and guides you to fix issues yourself. |
+
+### Installing skills in Claude Code
+
+If you want team skills available globally (even when you start Claude Code inside a child repo like `Robot2026` or `software_training`):
+
+```text
+/plugin marketplace add frc2713/home
+/plugin install frc2713-skills@frc2713
+```
+
+Update later with:
+
+```text
+/plugin marketplace update frc2713
+```
+
+### Adding or editing a skill
+
+1. Edit or create `plugins/frc2713-skills/skills/<skill-name>/SKILL.md`.
+2. Run `node scripts/sync-skills.mjs` to update `.agents/skills/`.
+3. Bump `version` in both `plugins/frc2713-skills/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`.
+4. Update the Skills table above and open a PR.
