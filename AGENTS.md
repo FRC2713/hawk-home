@@ -6,7 +6,7 @@ This is the shared entry point for coding agent sessions across Red Hawk Robotic
 
 All local clones live as sibling directories beside this repo (`../<repo>`). Pointers are grouped by area:
 
-- **Hawk Suite** (orchestrator, shop tracker, scouting analytics, Slack bots, app template): see [repos/hawk-suite.md](repos/hawk-suite.md)
+- **Hawk Suite** (orchestrator, shop tracker, scouting analytics, Slack bots, app template, brand guide): see [repos/hawk-suite.md](repos/hawk-suite.md)
 - **Robotics and vision** (competition robot code, coprocessor vision, camera hardware, telemetry analysis, pathing libraries): see [repos/robotics-and-vision.md](repos/robotics-and-vision.md)
 - **Scouting and events** (match scouting PWA, event displays, transport): see [repos/scouting-and-events.md](repos/scouting-and-events.md)
 - **Training and facilities** (Java onboarding site, maze solver library, lab proposal): see [repos/training-and-facilities.md](repos/training-and-facilities.md)
@@ -23,6 +23,7 @@ All local clones live as sibling directories beside this repo (`../<repo>`). Poi
 - **Secrets:** never read, print, copy, or commit `.env`, `.env.*`, private keys, or token files.
 - **Git and releases:** do not commit, push, open PRs, or deploy to production unless the user asks. Do not push directly to `main` or deploy robot code to a robot without human review.
 - **Hawk Suite production:** app bugs belong in the individual app repos, not `hawk_suite`. Production releases only happen through `hawk_suite`'s release workflow after explicit confirmation.
+- **Hawk app branding:** all Hawk apps must follow the branding guidelines defined in `FRC2713/hawk-brand` (`../hawk-brand/agents/hawk-apps.md`, with `BRAND.md` and `brand/updates.md`). Before changing UI, themes, brand assets, charts, or user-facing copy in any Hawk app, read `../hawk-brand/agents/hawk-apps.md` (cloning `https://github.com/FRC2713/hawk-brand.git` into `../hawk-brand` if missing), use exact values from `brand/tokens.json` / `brand/tokens.css`, use unmodified original marks/assets from `assets/manifest.json` with self-hosted local fonts, and record the consumed `hawk-brand` commit SHA in the app's branding docs.
 - **Youth protection (`hawk-mod`):** never weaken or bypass `hawk-mod`'s token-plane isolation, one-way roster sync, `administrator()` gating, or no-message-text logging rules.
 
 ## Team skills
@@ -40,7 +41,7 @@ When a student asks to learn a concept or wants a teaching review of their robot
 
 Read these on demand rather than loading everything upfront:
 
-- [docs/branding.md](docs/branding.md): Red Hawk Robotics 2713 palette, typography, dark mode, and logo rules.
+- [docs/branding.md](docs/branding.md): quick summary of Red Hawk Robotics 2713 branding rules (canonical source: `FRC2713/hawk-brand` in `../hawk-brand`).
 - [docs/coding-standards.md](docs/coding-standards.md): WPILib/Java, Hawk web app, Docker, and git conventions.
 - [docs/setup.md](docs/setup.md): macOS, Windows, and multi-harness setup instructions.
 - [docs/agents/issue-tracker.md](docs/agents/issue-tracker.md): GitHub Issues and Wayfinder commands via `gh`.

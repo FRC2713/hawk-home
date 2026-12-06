@@ -1,8 +1,8 @@
 # Red Hawk Robotics 2713 branding
 
-Canonical visual and typography standard for FRC 2713 web apps (`hawk-shop`, `hawk-eye`, and future Hawk apps).
+Quick summary of the visual and typography standard for FRC 2713 web apps (`hawk-shop`, `hawk-eye`, and all Hawk apps).
 
-Source of truth: Red Hawk Robotics 2713 Brand Quick Reference, September 2026 edition (modified October 24, 2026), stored in the team Google Drive (`0_Templates and Brand Assets`).
+**Canonical source of truth:** `FRC2713/hawk-brand` (`../hawk-brand`, live at https://frc2713.github.io/hawk-brand/). All Hawk apps must follow `../hawk-brand/agents/hawk-apps.md`, `BRAND.md`, `brand/updates.md`, `brand/tokens.json` / `brand/tokens.css`, and `assets/manifest.json`. If anything in this summary differs from `hawk-brand`, `hawk-brand` wins.
 
 This team reference supersedes the older Inter and `#BD0029` palette still present in `hawk-app-template` and `garage-proposal`. When incidental examples disagree with the table below, the table governs.
 

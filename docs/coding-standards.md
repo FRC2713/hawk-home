@@ -28,7 +28,7 @@ These conventions apply across `FRC2713` repositories. If a child repo's own `AG
 - **Database:** Single SQLite file under `DATA_DIR` (`/data` in production) with `better-sqlite3`, WAL mode, `foreign_keys = ON`, and immutable numbered SQL migrations (`migrations/NNNN_name.sql`) applied on boot. Back up SQLite via the SQLite backup API, never `cp`.
 - **Containers:** Multi-stage Debian-slim images (not Alpine) using `npm ci --ignore-scripts` so native prebuilds work. Expose `/health` or `/api/health` with a Docker `HEALTHCHECK`.
 - **Auth boundary:** Apps deployed behind `hawk_suite` trust proxy identity headers only when `HAWK_SUITE_TRUST_PROXY` is enabled, never expose app ports directly, and never trust browser-supplied identity headers.
-- **Branding:** Follow [branding.md](branding.md) with self-hosted Fontsource fonts so apps render on a shop LAN without internet access.
+- **Branding:** All Hawk apps must follow the branding guidelines defined in `FRC2713/hawk-brand` (`../hawk-brand/agents/hawk-apps.md`; quick summary in [branding.md](branding.md)). Consume exact values from `brand/tokens.json` / `brand/tokens.css`, use unmodified original artwork from `assets/manifest.json`, self-host fonts locally so apps render on a shop LAN without internet access, and record the consumed `hawk-brand` commit SHA in the app's branding documentation.
 
 ## Verification and git hygiene
 
