@@ -2,7 +2,7 @@
 
 Issues and specs across `FRC2713` repos live as GitHub issues. Use the `gh` CLI for all operations.
 
-When running from `FRC2713/home`, pass `-R FRC2713/<repo>` explicitly (or run `gh` inside the target repo's checkout so `gh` infers the remote from `git remote -v`).
+When running from `FRC2713/hawk-home`, pass `-R FRC2713/<repo>` explicitly (or run `gh` inside the target repo's checkout so `gh` infers the remote from `git remote -v`).
 
 ## Conventions
 

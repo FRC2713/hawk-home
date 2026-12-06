@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Shared Claude Code and Codex skills for the FRC 2713 software team.",
-    "version": "0.7.0"
+    "version": "0.7.2"
   },
   "plugins": [
     {
       "name": "frc2713-skills",
       "source": "./plugins/frc2713-skills",
       "description": "The team's shared skills for learning, code review, Hawk app creation, and org Slack summaries.",
-      "version": "0.7.0"
+      "version": "0.7.2"
     }
   ]
 }

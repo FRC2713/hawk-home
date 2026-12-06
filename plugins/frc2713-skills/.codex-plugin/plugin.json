@@ -1,12 +1,12 @@
 {
   "name": "frc2713-skills",
-  "version": "0.7.0",
+  "version": "0.7.2",
   "description": "Shared skills for the FRC 2713 software team.",
   "author": {
     "name": "FRC 2713 - Red Hawk Robotics"
   },
-  "homepage": "https://github.com/FRC2713/home",
-  "repository": "https://github.com/FRC2713/home",
+  "homepage": "https://github.com/FRC2713/hawk-home",
+  "repository": "https://github.com/FRC2713/hawk-home",
   "keywords": ["frc2713", "education", "hawk-apps"],
   "skills": "./skills/",
   "interface": {
@@ -16,7 +16,7 @@
     "developerName": "FRC 2713 - Red Hawk Robotics",
     "category": "Developer Tools",
     "capabilities": ["Interactive", "Write"],
-    "websiteURL": "https://github.com/FRC2713/home",
+    "websiteURL": "https://github.com/FRC2713/hawk-home",
     "defaultPrompt": [
       "Use $create-hawk-app to help me create my first Hawk app.",
       "Use $teach-me to teach me a programming concept.",

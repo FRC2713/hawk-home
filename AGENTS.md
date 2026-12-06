@@ -7,7 +7,7 @@ This is the shared entry point for coding agent sessions across Red Hawk Robotic
 All local clones live as sibling directories beside this repo (`../<repo>`). Pointers are grouped by area:
 
 - **Hawk Suite** (orchestrator, shop tracker, scouting analytics, Slack bots, app template): see [repos/hawk-suite.md](repos/hawk-suite.md)
-- **Robotics and vision** (competition robot code, coprocessor vision, pathing libraries): see [repos/robotics-and-vision.md](repos/robotics-and-vision.md)
+- **Robotics and vision** (competition robot code, coprocessor vision, camera hardware, telemetry analysis, pathing libraries): see [repos/robotics-and-vision.md](repos/robotics-and-vision.md)
 - **Scouting and events** (match scouting PWA, event displays, transport): see [repos/scouting-and-events.md](repos/scouting-and-events.md)
 - **Training and facilities** (Java onboarding site, maze solver library, lab proposal): see [repos/training-and-facilities.md](repos/training-and-facilities.md)
 
