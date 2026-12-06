@@ -10,5 +10,5 @@ Student software onboarding curriculum, supporting Java libraries, and facilitie
 
 ## Replaced and archived repos
 
-- **skills** (`FRC2713/skills`): consolidated into this repo (`FRC2713/home`). Team skills now live in `plugins/frc2713-skills/skills/`.
+- **skills** (`FRC2713/skills`): consolidated into this repo (`FRC2713/hawk-home`). Team skills now live in `plugins/frc2713-skills/skills/`.
 - **rhr-mfg** (`FRC2713/rhr-mfg`, archived): legacy Next.js + Supabase manufacturing tracker, superseded by `hawk-shop`.

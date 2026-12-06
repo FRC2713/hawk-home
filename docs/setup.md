@@ -1,14 +1,14 @@
 # Machine and harness setup
 
-How to clone `FRC2713/home` and configure your coding agent on macOS or Windows.
+How to clone `FRC2713/hawk-home` and configure your coding agent on macOS or Windows.
 
 ## 1. Folder layout
 
-Pick one parent folder for your FRC 2713 repos, such as `~/code` on macOS/Linux or `C:\code` on Windows. Clone `FRC2713/home` alongside your other clones:
+Pick one parent folder for your FRC 2713 repos, such as `~/code` on macOS/Linux or `C:\code` on Windows. Clone `FRC2713/hawk-home` alongside your other clones:
 
 ```text
 code/
-  home/                 # or frc2713-home/ if you have a personal home repo
+  hawk-home/
   Robot2026/
   software_training/
   hawk-shop/
@@ -18,7 +18,7 @@ code/
 Because every pointer in `repos/*.md` uses relative sibling paths (`../<repo>`), the folder name of this repo does not matter.
 
 ```bash
-git clone https://github.com/FRC2713/home.git
+git clone https://github.com/FRC2713/hawk-home.git
 ```
 
 ## 2. GitHub CLI (`gh`)
@@ -42,12 +42,12 @@ Start your agent session inside this repo folder. Each tool picks up the config 
 
 ### Plugin install (recommended for global skills)
 
-If you want `teach-me`, `review-my-code`, `create-hawk-app`, and `org-summary` available in any repo (not just when starting from `FRC2713/home`), install the plugin:
+If you want `teach-me`, `review-my-code`, `create-hawk-app`, and `org-summary` available in any repo (not just when starting from `FRC2713/hawk-home`), install the plugin:
 
 In Claude Code:
 
 ```text
-/plugin marketplace add frc2713/home
+/plugin marketplace add frc2713/hawk-home
 /plugin install frc2713-skills@frc2713
 ```
 
@@ -56,7 +56,7 @@ Update later with `/plugin marketplace update frc2713`.
 In Codex:
 
 ```bash
-codex plugin marketplace add frc2713/home --ref main
+codex plugin marketplace add frc2713/hawk-home --ref main
 codex plugin add frc2713-skills@frc2713
 ```
 

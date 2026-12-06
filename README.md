@@ -16,9 +16,9 @@ This repo gives students and mentors one entry point for coding agents across ou
 
 ## Quick start
 
-1. Clone this repo into the same parent folder as your other FRC 2713 clones (for example `~/code/home` or `C:\code\home`; if you already have a personal `home` folder, clone it as `frc2713-home`):
+1. Clone this repo into the same parent folder as your other FRC 2713 clones (for example `~/code/hawk-home` or `C:\code\hawk-home`):
    ```bash
-   git clone https://github.com/FRC2713/home.git
+   git clone https://github.com/FRC2713/hawk-home.git
    ```
 2. Start your coding agent inside this folder. It reads `AGENTS.md` (or `CLAUDE.md`), looks up sibling repos under `../<repo>`, and clones missing ones when needed.
 3. For full macOS, Windows, and harness instructions, see [docs/setup.md](docs/setup.md).
@@ -30,14 +30,14 @@ This repo gives students and mentors one entry point for coding agents across ou
 | `/teach-me <topic>` | Adaptive Java and FRC tutor aligned with the `software_training` curriculum. Calibrates what you know and guides you one step at a time. |
 | `/review-my-code` | Interactive teaching code review for FRC / WPILib Java. Walks through your code worst-first and guides you to fix issues yourself. |
 | `/create-hawk-app` | Guides a non-programmer through checking their computer, creating a safe copy of the Hawk app template, describing their app, verifying it, and opening it locally. |
-| `/org-summary [duration]` | Scans GitHub issues and pull requests across all active repos tracked in `FRC2713/home` over a given duration (or asks if omitted) and builds a Slack-ready org update. |
+| `/org-summary [duration]` | Scans GitHub issues and pull requests across all active repos tracked in `FRC2713/hawk-home` over a given duration (or asks if omitted) and builds a Slack-ready org update. |
 
 ### Installing skills globally
 
 In Claude Code:
 
 ```text
-/plugin marketplace add frc2713/home
+/plugin marketplace add frc2713/hawk-home
 /plugin install frc2713-skills@frc2713
 ```
 
@@ -46,7 +46,7 @@ Update later with `/plugin marketplace update frc2713`.
 In Codex:
 
 ```bash
-codex plugin marketplace add frc2713/home --ref main
+codex plugin marketplace add frc2713/hawk-home --ref main
 codex plugin add frc2713-skills@frc2713
 ```
 
