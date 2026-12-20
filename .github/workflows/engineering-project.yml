@@ -1,0 +1,44 @@
+name: Sync Engineering project
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Report counts without adding items
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: engineering-project-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: (github.event_name == 'workflow_dispatch' || vars.ENGINEERING_SYNC_ENABLED == 'true') && github.repository == 'FRC2713/hawk-home' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment: engineering-sync
+    steps:
+      - uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a
+        with:
+          persist-credentials: false
+      - run: node --test scripts/engineering-project.test.mjs
+      - name: Mint a short-lived FRC2713 installation token
+        id: app
+        uses: actions/create-github-app-token@fb0797294328306dc0f5b538cf6e30e37198ed31
+        with:
+          client-id: ${{ vars.ENGINEERING_APP_CLIENT_ID }}
+          private-key: ${{ secrets.ENGINEERING_APP_PRIVATE_KEY }}
+          owner: FRC2713
+          permission-organization-projects: write
+          permission-issues: read
+          permission-pull-requests: read
+      - name: Add missing issues and pull requests
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APPLY: ${{ github.event_name == 'schedule' || inputs.dry_run == false }}
+        run: node scripts/engineering-project.mjs
