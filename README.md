@@ -31,6 +31,7 @@ This repo gives students and mentors one entry point for coding agents across ou
 | `/review-my-code` | Interactive teaching code review for FRC / WPILib Java. Walks through your code worst-first and guides you to fix issues yourself. |
 | `/create-hawk-app` | Guides a non-programmer through checking their computer, creating a safe copy of the Hawk app template, describing their app, verifying it, and opening it locally. |
 | `/org-summary [duration]` | Scans GitHub issues and pull requests across all active repos tracked in `FRC2713/hawk-home` over a given duration (or asks if omitted) and builds a Slack-ready org update. |
+| `/simulate-game` | Turns an FRC game manual into a simulated game in `hawk-match-sim`, evolves robots to find what wins, shows a match in 3D, and reruns as you change assumptions. |
 
 ### Installing skills globally
 

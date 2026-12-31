@@ -7,7 +7,7 @@ This is the shared entry point for coding agent sessions across Red Hawk Robotic
 All local clones live as sibling directories beside this repo (`../<repo>`). Pointers are grouped by area:
 
 - **Hawk Suite** (orchestrator, shop tracker, scouting analytics, Slack bots, app template, brand guide): see [repos/hawk-suite.md](repos/hawk-suite.md)
-- **Robotics and vision** (competition robot code, coprocessor vision, camera hardware, telemetry analysis, pathing libraries): see [repos/robotics-and-vision.md](repos/robotics-and-vision.md)
+- **Robotics and vision** (competition robot code, coprocessor vision, camera hardware, telemetry analysis, match simulation, pathing libraries): see [repos/robotics-and-vision.md](repos/robotics-and-vision.md)
 - **Scouting and events** (match scouting PWA, event displays, transport): see [repos/scouting-and-events.md](repos/scouting-and-events.md)
 - **Training and facilities** (Java onboarding site, maze solver library, lab proposal): see [repos/training-and-facilities.md](repos/training-and-facilities.md)
 
@@ -34,6 +34,7 @@ Team skills live in `plugins/frc2713-skills/skills/` (synced to `.agents/skills/
 - `/review-my-code`: interactive teaching code review for FRC and WPILib Java. Surfaces issues worst-first and guides the student to fix them instead of rewriting the file.
 - `/create-hawk-app`: guides a non-programmer through preflight checks, creating a safe copy of `hawk-app-template`, describing the app, verifying it, and opening it locally.
 - `/org-summary [duration]`: summarizes GitHub issue and pull request activity across all active `FRC2713` repos tracked in this repo into a Slack-ready update. Asks for a duration if omitted.
+- `/simulate-game`: turns an FRC game manual into a simulated game in `../hawk-match-sim`, evolves robots to find what wins, and iterates on the assumptions with the user.
 
 When a student asks to learn a concept or wants a teaching review of their robot code, use `/teach-me` or `/review-my-code`.
 
