@@ -1,6 +1,6 @@
 # FRC 2713 robotics and vision repos
 
-Competition robot code, coprocessor vision pipelines, camera hardware, telemetry log analysis, and pathing libraries for Red Hawk Robotics.
+Competition robot code, coprocessor vision pipelines, camera hardware, telemetry log analysis, match simulation, and pathing libraries for Red Hawk Robotics.
 
 ## Public repos
 
@@ -15,6 +15,7 @@ Competition robot code, coprocessor vision pipelines, camera hardware, telemetry
 
 These require `FRC2713` GitHub org access. Read each repo's own docs once cloned.
 
+- **hawk-match-sim** (Monte Carlo match simulator that evolves robots and strategies for an FRC game, Rust, private): `../hawk-match-sim`. Remote: `https://github.com/FRC2713/hawk-match-sim.git`. Read `AGENTS.md` and `README.md` first. Use `/simulate-game` to add or explore a game.
 - **preseason2027** (2027 preseason robot work, private): `../preseason2027`. Remote: `https://github.com/FRC2713/preseason2027.git`.
 - **object-detection-pipeline** (Vision and object detection pipeline, private): `../object-detection-pipeline`. Remote: `https://github.com/FRC2713/object-detection-pipeline.git`.
 - **PhunWithPhysics26** (2026 physics and simulation experiments, private): `../PhunWithPhysics26`. Remote: `https://github.com/FRC2713/PhunWithPhysics26.git`.

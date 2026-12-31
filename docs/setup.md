@@ -42,7 +42,7 @@ Start your agent session inside this repo folder. Each tool picks up the config 
 
 ### Plugin install (recommended for global skills)
 
-If you want `teach-me`, `review-my-code`, `create-hawk-app`, and `org-summary` available in any repo (not just when starting from `FRC2713/hawk-home`), install the plugin:
+If you want `teach-me`, `review-my-code`, `create-hawk-app`, `org-summary`, and `simulate-game` available in any repo (not just when starting from `FRC2713/hawk-home`), install the plugin:
 
 In Claude Code:
 

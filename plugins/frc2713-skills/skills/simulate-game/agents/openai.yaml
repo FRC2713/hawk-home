@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulate Game"
+  short_description: "Turn an FRC game manual into simulated matches and find what wins"
+  default_prompt: "Use $simulate-game to analyze an FRC game manual and find the best robot and strategy."
